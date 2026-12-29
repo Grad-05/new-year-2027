@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#180d0a">
+  <meta name="description" content="Тёплое новогоднее поздравление — с любовью и уютом.">
+  <title>С Новым 2027 годом!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <main>
+    <section class="hero" id="home" aria-label="Новогодняя комната">
+      <div class="hero__image" role="img" aria-label="Уютная новогодняя комната с ёлкой, камином и подарками"></div>
+      <div class="hero__shade" aria-hidden="true"></div>
+
+      <!-- Это настоящие элементы сайта, а не часть фоновой картинки. -->
+      <div class="controls" aria-label="Настройки атмосферы">
+        <button class="toggle" id="musicToggle" type="button" aria-pressed="false">
+          <span class="toggle__symbol" aria-hidden="true">♫</span>
+          <span id="musicLabel">Музыка: выкл.</span>
+          <span class="switch" aria-hidden="true"><span></span></span>
+        </button>
+        <button class="toggle" id="snowToggle" type="button" aria-pressed="true">
+          <span class="toggle__symbol" aria-hidden="true">❄</span>
+          <span id="snowLabel">Снегопад: вкл.</span>
+          <span class="switch" aria-hidden="true"><span></span></span>
+        </button>
+      </div>
+      <a class="scroll-cue" href="#letter" aria-label="Прокрутить к новогоднему письму">
+        <span>Листайте вниз</span>
+        <i aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <section class="letter-section" id="letter" aria-label="Новогоднее письмо">
+      <div class="letter-backdrop" aria-hidden="true"></div>
+      <div class="letter-content">
+        <span class="letter-kicker">✧ Письмо, написанное от души ✧</span>
+        <article class="letter-card">
+          <div class="wax-seal" aria-hidden="true">✦</div>
+          <p class="letter-greeting">Дорогой друг!</p>
+          <div class="letter-copy">
+            <p class="reveal">Вот и наступает новый год — время новых надежд, искренних улыбок и маленьких чудес.</p>
+            <p class="reveal">Пусть в твоей жизни всегда будет место для счастья, душевного тепла и людей, рядом с которыми можно оставаться собой.</p>
+            <p class="reveal">Желаю, чтобы мечты постепенно становились реальностью, чтобы хватало смелости открывать новые горизонты и сил воплощать задуманное.</p>
+            <p class="reveal">Пусть трудности остаются позади, а впереди ждут удивительные события, добрые встречи и воспоминания, которые захочется хранить.</p>
+            <p class="reveal">Береги себя, цени близких и не переставай верить в чудеса. Ведь иногда самое прекрасное начинается совершенно неожиданно.</p>
+          </div>
+          <p class="letter-ending reveal">С Новым 2027 годом!</p>
+          <p class="letter-signature reveal">С самыми добрыми пожеланиями <span>♥</span></p>
+        </article>
+        <a href="#home" class="back-link">↑ Вернуться к началу</a>
+      </div>
+    </section>
+  </main>
+  <audio id="backgroundMusic" src="music.mp3" loop preload="none"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
